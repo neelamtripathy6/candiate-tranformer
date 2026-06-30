@@ -1,0 +1,21 @@
+{
+    "candidate_details": {
+        "name": "Neelam Tripathy",
+        "email_csv": "neelam@gmail.com"
+    },
+    "resume_details": {
+        "email_extracted": "neelamtripathy6@gmail.com",
+        "phone": "7847800165",
+        "skills": [
+            "python",
+            "java",
+            "machine learning",
+            "deep learning",
+            "nlp",
+            "pandas",
+            "numpy",
+            "data analysis",
+            "communication"
+        ]
+    }
+}
